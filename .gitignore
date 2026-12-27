@@ -1,0 +1,16 @@
+# Dataset files
+data/MachineLearningCVE/
+data/raw/
+data/processed/
+
+# Python
+venv/
+.venv/
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.DS_Store
